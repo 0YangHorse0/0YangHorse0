@@ -1,12 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/venti1ator/venti1ator/main/assets/profile-banner.svg" alt="Yang Horse — software, AI, bots and systems" width="100%" />
+  <img src="https://raw.githubusercontent.com/venti1ator/venti1ator/main/assets/profile-banner.svg" alt="Yang Horse" width="100%" />
 </p>
 
 <h1 align="center">Yang Horse <sub>@venti1ator</sub></h1>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/venti1ator/venti1ator/main/assets/maison-margiela-paris.jpg" alt="Maison Margiela, Paris" width="320" />
-</p>
 
 <details open>
   <summary>🇷🇺 Русский</summary>
