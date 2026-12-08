@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/venti1ator/venti1ator/main/assets/profile-banner.svg" alt="Yang Horse" width="100%" />
+  <img src="https://raw.githubusercontent.com/venti1ator/venti1ator/main/assets/profile-banner.svg" alt="Yang Horse — software, AI, bots and systems" width="100%" />
 </p>
 
 <h1 align="center">Yang Horse <sub>@venti1ator</sub></h1>
@@ -82,7 +82,7 @@
 
 - [Rock, Paper, Scissors](https://github.com/venti1ator/rock-paper-scissors) — a Python version of the classic game · версия классической игры на Python · варіант класичної гри на Python.
 - [Longest Word](https://github.com/venti1ator/venti1ator-How-to-find-longest-word) — a small Python exercise · небольшое упражнение на Python · невелика вправа на Python.
-- [Animated Web Demo](https://github.com/venti1ator/Web) — a Flask page with HTML, CSS, JavaScript, and a loading animation · веб-страница на Flask с анимацией загрузки · вебсторінка на Flask з анімацією завантаження.
+- [Animated Web Demo](https://github.com/venti1ator/Web) — a Flask page with HTML, CSS, JavaScript, and a loading animation · веб-страница на Flask с HTML, CSS, JavaScript и анимацией загрузки · вебсторінка Flask з HTML, CSS, JavaScript та анімацією завантаження.
 
 ### 🗣️ Languages · Языки · Мови
 
