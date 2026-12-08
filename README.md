@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/venti1ator/venti1ator/main/assets/profile-banner.svg" alt="Yang Horse — software, AI, bots and systems" width="100%" />
+  <img src="https://raw.githubusercontent.com/venti1ator/venti1ator/main/assets/profile-banner.gif" alt="Yang Horse — animated floral frame" width="100%" />
 </p>
 
 <h1 align="center">Yang Horse <sub>@venti1ator</sub></h1>
