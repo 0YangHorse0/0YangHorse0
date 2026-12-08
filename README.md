@@ -2,14 +2,6 @@
   <img src="https://raw.githubusercontent.com/venti1ator/venti1ator/main/assets/profile-banner.gif" alt="Yang Horse — animated floral frame" width="100%" />
 </p>
 
-<p align="center">
-  <img src="assets/profile-avatar.png" width="112" alt="Круглый знак Yang Horse с красными и белыми цветами" />
-  <br />
-  <strong>Yang Horse</strong> · <sub>@venti1ator</sub>
-  <br />
-  <sub>✿ белые лепестки · красные цветы · тёмная зелень ✿</sub>
-</p>
-
 ### ✿ Обо мне · About me · Про мене
 
 <details open>
