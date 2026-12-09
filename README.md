@@ -2,6 +2,12 @@
   <img src="https://raw.githubusercontent.com/venti1ator/venti1ator/main/assets/profile-banner.gif" alt="Yang Horse — animated floral frame" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/eitaar/eitaar/blob/a595de90a30db9650b86dbf6c238981a6728415f/smil-anim.svg">
+    <img src="https://raw.githubusercontent.com/eitaar/eitaar/a595de90a30db9650b86dbf6c238981a6728415f/smil-anim.svg" alt="SMIL animation by eitaar" width="100%" />
+  </a>
+</p>
+
 ### ✿ Обо мне · About me · Про мене
 
 <details open>
@@ -68,12 +74,4 @@
 </p>
 
 <p align="center">✿ · ❀ · ✿<br />Спасибо, что заглянули · Thanks for stopping by · Дякую, що завітали</p>
-<details>
-  <summary>🎞️ SMIL animation</summary>
-  <p align="center">
-    <a href="https://github.com/eitaar/eitaar/blob/a595de90a30db9650b86dbf6c238981a6728415f/smil-anim.svg">
-      <img src="https://raw.githubusercontent.com/eitaar/eitaar/a595de90a30db9650b86dbf6c238981a6728415f/smil-anim.svg" alt="SMIL animation by eitaar" width="256" loading="lazy" />
-    </a>
-  </p>
-</details>
 
