@@ -1,3 +1,9 @@
+https://raw.githubusercontent.com/eitaar/eitaar/a595de90a30db9650b86dbf6c238981a6728415f/smil-anim.svg
+
+
+
+
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/venti1ator/venti1ator/main/assets/profile-banner.gif" alt="Yang Horse — animated floral frame" width="100%" />
 </p>
